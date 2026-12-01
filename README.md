@@ -1,24 +1,46 @@
-# Hey there! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px">
+# Marton Paulo
 
-<img align="right" alt="GIF of a man typing on a cat as if it were a keyboard" src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExOTR1d3NkYTc2YWhudWE1NmFueDZoeGR5eXpxaHFlNmYzMzMwdjdreSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/l44Ql1aJFFtdExHEc/giphy.webp" width="400" />
+I'm a **Senior Full Stack Engineer and AI Developer**, based in Spain and working with teams in
+Latin America and Spain. Most of my work is web products in React, TypeScript and Java, plus
+native apps for the Mac and iPhone in Swift. I also build tooling for coding agents: the skills
+they follow and the tests a change must pass before it reaches the main branch.
 
-I'm Marton, a **senior full-stack developer** and a proud **vibe coder** 🤖
+### Full stack
 
-I've been shipping for the web since 2019: React, Next.js and TypeScript up front, Node.js, Java and Spring Boot behind the API. These days most of my code is written by AI agents I direct. I describe the change, they draft it, and I review, test and ship it. The craft didn't go away, it moved to the guardrails. 🛡️
+I have been writing software for 7 years. In my recent enterprise work I built Java 21
+services on Spring WebFlux and .NET, the React and TypeScript screens that use them, and the REST
+and Kafka integrations between them. I started as a front-end developer. Keyboard access and screen reader
+labels are still the first things I check on a screen.
 
-At the beginning, I didn't choose front-end... front-end chose me! 🎯 Pixel perfection and accessibility are still where I care most, and lately that includes native apps for the Mac and iPhone in Swift.
+### AI agents
 
-I have a degree in Systems Analysis and Development and a specialization in Full Stack Development 🎓
+On that enterprise team I also built an agent toolkit on GitHub Copilot CLI. Its skills take a
+ticket from the brief to a verification report. MCP servers connect the agent to the team's issue
+tracker, wiki and code host, and a local runner repeats the CI checks on my machine.
+
+At home I wrote Workbench, a set of Claude Code skills that plan, implement, review and release my
+own projects. Several agents can work on one backlog at once, and a question only I can answer
+waits for me on an inbox page. On these projects I write each issue and its acceptance criteria,
+and the agents write most of the code against them.
 
 ### What I'm building
 
-Free, local-first software for the web, the Mac and the iPhone, where your data stays on your machine. The current list lives at [martonpaulo.com](https://martonpaulo.com).
+I build free apps for the Mac and the web, and most of them keep their data on your own device.
+[WindowHop](https://github.com/martonpaulo/windowhop) is a window switcher for macOS, derived from
+AltTab. [Meantime](https://github.com/martonpaulo/meantime) puts world clocks in the menu bar.
+[Ink Tools](https://github.com/martonpaulo/ink-tools) adds plugins to Supernote tablets and opens
+their notebook files on the Mac. [Tabelo](https://github.com/martonpaulo/tabelo) converts one table
+between six text formats in the browser. The full list is at [martonpaulo.com](https://martonpaulo.com).
 
 ### Off the keyboard
 
-- 🗣️ Languages: I speak Portuguese, English, Spanish and Esperanto, and I've studied Chinese, French, Russian and Brazilian Sign Language
-- 🔭 Anything uncommon enough to make me curious 
-- ⚙️ Tinkering with my tools: Hammerspoon, Raycast and a Mac that automates itself
+I'm Brazilian. I work in Portuguese, English or Spanish, and I also speak Esperanto. I've studied Chinese,
+French, Russian and Brazilian Sign Language too. Some of my side projects start with something
+uncommon, such as a typeface for Moon, a raised alphabet published in 1845 for people who lose
+their sight later in life. Hammerspoon and Raycast scripts run most of my Mac.
+
+I have a technologist degree in systems analysis and development, and a postgraduate
+specialisation in full stack development from PUC Minas.
 
 ### Stack
 
@@ -28,12 +50,15 @@ Free, local-first software for the web, the Mac and the iPhone, where your data 
 ![Astro](https://img.shields.io/badge/astro-%23BC52EE.svg?style=for-the-badge&logo=astro&logoColor=white)
 ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=dotnet&logoColor=white)
+![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-000?style=for-the-badge&logo=apachekafka)
 
-![Spring Boot](https://img.shields.io/badge/spring%20boot-%236DB33F.svg?style=for-the-badge&logo=springboot&logoColor=white)
 ![Swift](https://img.shields.io/badge/swift-F54A2A?style=for-the-badge&logo=swift&logoColor=white)
 ![SwiftUI](https://img.shields.io/badge/swiftui-%230D96F6.svg?style=for-the-badge&logo=swift&logoColor=white)
 ![Claude Code](https://img.shields.io/badge/claude%20code-%23D97757.svg?style=for-the-badge&logo=claude&logoColor=white)
-![Codex / ChatGPT](https://img.shields.io/badge/codex%20%2F%20chatgpt-000000.svg?style=for-the-badge)
+![GitHub Copilot](https://img.shields.io/badge/github%20copilot-000000.svg?style=for-the-badge&logo=githubcopilot&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-000000.svg?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg">
