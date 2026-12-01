@@ -1,7 +1,7 @@
 # Marton Paulo
 
-I'm a **Senior Full Stack Engineer and AI Developer**, based in Spain and working with teams in
-Latin America and Spain. Most of my work is web products in React, TypeScript and Java, plus
+I'm a **Senior Full Stack Engineer and AI Developer**, based in Latin America and Spain and
+working with teams in the United States and Europe. Most of my work is web products in React, TypeScript and Java, plus
 native apps for the Mac and iPhone in Swift. I also build tooling for coding agents: the skills
 they follow and the tests a change must pass before it reaches the main branch.
 
