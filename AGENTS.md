@@ -6,7 +6,7 @@
 - Code name: `GitHubBio`
 - Slug: `martonpaulo`
 - Identifier name: `githubbio`
-- Benefit-first description: The GitHub profile of `martonpaulo`: who he is, what he builds, and his most used languages, redrawn each week.
+- Benefit-first description: The GitHub profile of Marton Paulo: who he is, what he builds, and his most used languages, redrawn each week.
 - Repository: `martonpaulo/martonpaulo` (public)
 - Public identifiers: The GitHub profile `github.com/martonpaulo`; GitHub shows this repository's `README.md` there.
 - Landing page: None. The profile README is the page; the projects live at `martonpaulo.com`.
