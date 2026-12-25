@@ -25,6 +25,9 @@ and wants to know in under a minute who Marton is and what he builds.
   owner's choice.
 - Call a third-party statistics service at view time: the hosted one it replaced started answering
   503 and left a broken image. Reopened only if GitHub itself offers the card.
+  One picture is the exception: the GIF of a man who types on a cat, linked from GIPHY; the owner
+  accepts the risk that it breaks the same way
+  ([#10](https://github.com/martonpaulo/martonpaulo/issues/10)).
 
 ## How you know it worked
 

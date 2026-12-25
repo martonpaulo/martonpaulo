@@ -1,5 +1,7 @@
 # Marton Paulo
 
+<img align="right" alt="GIF of a man typing on a cat as if it were a keyboard" src="https://media.giphy.com/media/l44Ql1aJFFtdExHEc/giphy.gif" width="400">
+
 I'm a **Senior Full Stack Engineer and AI Developer**, based in Latin America and Spain and
 working with teams in the United States and Europe. Most of my work is web products in React, TypeScript and Java, plus
 native apps for the Mac and iPhone in Swift. I also build tooling for coding agents: the skills
