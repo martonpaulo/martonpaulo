@@ -2,47 +2,49 @@
 
 <img align="right" alt="GIF of a man typing on a cat as if it were a keyboard" src="https://media.giphy.com/media/l44Ql1aJFFtdExHEc/giphy.webp" width="400">
 
-I'm a **Senior Full Stack Engineer and AI Developer**, based in Latin America and Spain and
-working with teams in the United States and Europe. Most of my work is web products in React, TypeScript and Java, plus
-native apps for the Mac and iPhone in Swift. I also build tooling for coding agents: the skills
-they follow and the tests a change must pass before it reaches the main branch.
+I'm a **Senior Full Stack Engineer and AI Developer** in Valencia, Spain. I build and ship my own apps for
+the web and the Mac, and AI tools for developers, in React, TypeScript, and Swift. At work I have built
+enterprise software, from the services to the screens.
+
+I'm open to work: full time or a long-term contract, on your team's hours in the US or Europe. I work remotely, or
+hybrid in Spain, and you can hire me in Spain or Latin America. My email address is at
+[martonpaulo.com](https://martonpaulo.com).
 
 ### Full stack
 
-I have been writing software for 7 years. In my recent enterprise work I built Java 21
-services on Spring WebFlux and .NET, the React and TypeScript screens that use them, and the REST
-and Kafka integrations between them. I started as a front-end developer. Keyboard access and screen reader
-labels are still the first things I check on a screen.
+I have been writing software for 7 years. At ITX I built Java 21 and .NET services, the React and
+TypeScript screens that use them, and the Kafka and Salesforce integrations between them. Before that, I helped
+to redesign a Wiley platform that more than 5 million people have used. I started on the front end, in a
+university accessibility lab. A keyboard and a screen reader are still the first things I check on a screen.
 
 ### AI agents
 
-On that enterprise team I also built an agent toolkit on GitHub Copilot CLI. Its skills take a
-ticket from the brief to a verification report. MCP servers connect the agent to the team's issue
-tracker, wiki and code host, and a local runner repeats the CI checks on my machine.
+I work with AI every day, and I am strict with it. My agents follow written rules, run the tests, and ask when
+they are not sure. I read what matters and decide what gets released.
 
-At home I wrote Workbench, a set of Claude Code skills that plan, implement, review and release my
-own projects. Several agents can work on one backlog at once, and a question only I can answer
-waits for me on an inbox page. On these projects I write each issue and its acceptance criteria,
-and the agents write most of the code against them.
+[Workbench](https://martonpaulo.com/workbench/) is the system I built to run several coding agents at once, each on its own branch. It takes an
+idea from a written issue to tested code. [Croqui](https://croqui.martonpaulo.com/), my design plugin, is in Claude's official plugin
+directory. At ITX I also built a toolkit for GitHub Copilot CLI, whose skills take a ticket from the brief to
+a verified change.
 
 ### What I'm building
 
-I build free apps for the Mac and the web, and most of them keep their data on your own device.
+I make apps to fix my own problems, and then I put most of them online for free.
 [WindowHop](https://github.com/martonpaulo/windowhop) is a window switcher for macOS, derived from
 AltTab. [Meantime](https://github.com/martonpaulo/meantime) puts world clocks in the menu bar.
-[Ink Tools](https://github.com/martonpaulo/ink-tools) adds plugins to Supernote tablets and opens
-their notebook files on the Mac. [Tabelo](https://github.com/martonpaulo/tabelo) converts one table
-between six text formats in the browser. The full list is at [martonpaulo.com](https://martonpaulo.com).
+[Tabelo](https://github.com/martonpaulo/tabelo) edits one table as a grid or as text, in the browser.
+[Ink Tools](https://github.com/martonpaulo/ink-tools) adds plugins to Supernote tablets.
+[MacDatePicker](https://github.com/martonpaulo/MacDatePicker), a date picker for other developers' Mac apps, is listed on the Swift
+Package Index. You can try small versions of my projects at [martonpaulo.com](https://martonpaulo.com).
 
 ### Off the keyboard
 
-I'm Brazilian. I work in Portuguese, English or Spanish, and I also speak Esperanto. I've studied Chinese,
-French, Russian and Brazilian Sign Language too. Some of my side projects start with something
-uncommon, such as a typeface for Moon, a raised alphabet published in 1845 for people who lose
-their sight later in life. Hammerspoon and Raycast scripts run most of my Mac.
+I'm Brazilian, and I collect languages. I work in Portuguese, English (Cambridge C1 Advanced), and Spanish, I
+speak Esperanto, and I am learning French. Some of my projects start with something uncommon, such as a
+typeface for Moon, a raised alphabet for people who lose their sight.
 
-I have a technologist degree in systems analysis and development, and a postgraduate
-specialisation in full stack development from PUC Minas.
+I have a postgraduate specialization in Full Stack Development from PUC Minas, and a technologist degree in
+Systems Analysis and Development from Universidade Católica de Brasília.
 
 ### Stack
 
